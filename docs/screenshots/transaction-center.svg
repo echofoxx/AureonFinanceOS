@@ -1,0 +1,31 @@
+<svg width="900" height="520" viewBox="0 0 900 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="900" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#431407"/>
+      <stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="520" rx="28" fill="url(#g)"/>
+  <rect x="24" y="24" width="852" height="472" rx="24" fill="#020617" fill-opacity="0.25" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="805" cy="72" r="34" fill="#f97316" fill-opacity="0.22"/>
+  <circle cx="842" cy="72" r="18" fill="#f97316" fill-opacity="0.45"/>
+  <text x="42" y="68" fill="#ffffff" font-size="34" font-weight="800" font-family="Arial, sans-serif">Aureon Ledger</text>
+  <text x="44" y="98" fill="#cbd5e1" font-size="16" font-family="Arial, sans-serif">Transaction Center with import preview, merchant normalization, and cash-flow treatment.</text>
+  <rect x="40" y="130" width="230" height="82" rx="18" fill="#1f130b" stroke="#f97316" stroke-opacity="0.45"/>
+<text x="58" y="162" fill="#cbd5e1" font-size="15" font-family="Arial, sans-serif">Rows Imported</text>
+<text x="58" y="190" fill="#ffffff" font-size="22" font-weight="700" font-family="Arial, sans-serif">184</text><rect x="300" y="130" width="230" height="82" rx="18" fill="#1f130b" stroke="#f97316" stroke-opacity="0.45"/>
+<text x="318" y="162" fill="#cbd5e1" font-size="15" font-family="Arial, sans-serif">Duplicates</text>
+<text x="318" y="190" fill="#ffffff" font-size="22" font-weight="700" font-family="Arial, sans-serif">3 flagged</text><rect x="560" y="130" width="230" height="82" rx="18" fill="#1f130b" stroke="#f97316" stroke-opacity="0.45"/>
+<text x="578" y="162" fill="#cbd5e1" font-size="15" font-family="Arial, sans-serif">Top Merchant</text>
+<text x="578" y="190" fill="#ffffff" font-size="22" font-weight="700" font-family="Arial, sans-serif">Walmart</text><rect x="40" y="240" width="230" height="82" rx="18" fill="#1f130b" stroke="#f97316" stroke-opacity="0.45"/>
+<text x="58" y="272" fill="#cbd5e1" font-size="15" font-family="Arial, sans-serif">Top Category</text>
+<text x="58" y="300" fill="#ffffff" font-size="22" font-weight="700" font-family="Arial, sans-serif">Groceries</text><rect x="300" y="240" width="230" height="82" rx="18" fill="#1f130b" stroke="#f97316" stroke-opacity="0.45"/>
+<text x="318" y="272" fill="#cbd5e1" font-size="15" font-family="Arial, sans-serif">Treatment</text>
+<text x="318" y="300" fill="#ffffff" font-size="22" font-weight="700" font-family="Arial, sans-serif">Reconciled</text><rect x="560" y="240" width="230" height="82" rx="18" fill="#1f130b" stroke="#f97316" stroke-opacity="0.45"/>
+<text x="578" y="272" fill="#cbd5e1" font-size="15" font-family="Arial, sans-serif">Period</text>
+<text x="578" y="300" fill="#ffffff" font-size="22" font-weight="700" font-family="Arial, sans-serif">Last 90 Days</text>
+  <rect x="40" y="380" width="790" height="64" rx="18" fill="#1f130b" stroke="#ffffff" stroke-opacity="0.12"/>
+  <rect x="64" y="408" width="680" height="8" rx="4" fill="#f97316" fill-opacity="0.22"/>
+  <rect x="64" y="408" width="430" height="8" rx="4" fill="#f97316"/>
+  <text x="64" y="468" fill="#94a3b8" font-size="13" font-family="Arial, sans-serif">Illustrative repository screenshot placeholder. Replace with live app capture when desired.</text>
+</svg>
