@@ -1,0 +1,45 @@
+# Aureon Finance OS - local secrets and generated files
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local data / runtime
+*.db
+*.sqlite
+*.sqlite3
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Backups / imports that may contain private financial data
+backups/
+exports/
+imports/
+*.backup.json
+*_backup.json
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

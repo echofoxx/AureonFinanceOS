@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aureon Finance OS v0.9.2-cashflow-reconciliation</title>
+  <meta name="description" content="Local-first financial outlook command center for TSP projections, budget, debts, assets, goals, and money-flow topology." />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div id="loginGate" class="login-gate">
+    <div class="login-card">
+      <div class="brand-mark">AO</div>
+      <h1>Aureon Finance OS</h1>
+      <p class="muted">Enter your household passphrase to continue. Data is stored in a local database on this server — nothing leaves this device.</p>
+      <form id="loginForm">
+        <input type="text" id="loginUsername" placeholder="Username" autocomplete="username" value="owner" required />
+        <input type="password" id="loginPassphrase" placeholder="Passphrase" autocomplete="current-password" required />
+        <button type="submit" class="primary-button">Log in</button>
+      </form>
+      <p class="login-error" id="loginError"></p>
+      <p class="editor-note" id="loginOfflineNote" style="display:none;">Can't reach the server. Showing local data only — changes won't sync until the connection is back. <button type="button" class="ghost-button" id="continueOffline">Continue offline</button></p>
+    </div>
+  </div>
+
+  <div id="app" class="app-shell" style="display:none;">
+    <header class="topbar">
+      <div class="brand-block">
+        <div class="brand-mark">AO</div>
+        <div>
+          <div class="eyebrow">Aureon Finance OS</div>
+          <h1>Household Finance Operating System</h1>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span class="status-pill" id="dataStatus">Local-first · Seed loaded</span>
+        <span class="status-pill user-pill" id="userStatus">Admin · Offline</span>
+        <button class="ghost-button theme-toggle" id="themeToggle" type="button" aria-label="Theme: Light. Click to switch theme."><span class="theme-icon" aria-hidden="true">☀️</span><span class="theme-swatch" aria-hidden="true"><i style="background:#ffffff"></i><i style="background:#0f8b5f"></i><i style="background:#19b8a6"></i></span><span class="theme-label">Light</span></button>
+        <button class="ghost-button" id="logoutButton" type="button">Log out</button>
+      </div>
+    </header>
+
+    <nav class="nav-tabs nav-rail" aria-label="Primary navigation">
+      <button class="nav-tab active" data-view="dashboard">Command</button>
+
+      <div class="nav-group" data-nav-family="plan">
+        <button class="nav-tab nav-menu-trigger" type="button" aria-haspopup="true" aria-expanded="false">Plan <span aria-hidden="true">▾</span></button>
+        <div class="nav-menu" role="menu">
+          <button class="nav-menu-item" data-view="cashflow" role="menuitem">Cash Flow</button>
+          <button class="nav-menu-item" data-view="budget" role="menuitem">Budget</button>
+          <button class="nav-menu-item" data-view="debt" role="menuitem">Debt Center</button>
+          <button class="nav-menu-item" data-view="goals" role="menuitem">Goals</button>
+          <button class="nav-menu-item" data-view="retirement" role="menuitem">Retirement</button>
+          <button class="nav-menu-item" data-view="forecast" role="menuitem">Forecast</button>
+          <button class="nav-menu-item" data-view="transactions" role="menuitem">Transactions</button>
+          <button class="nav-menu-item" data-view="planning" role="menuitem">Scenarios</button>
+        </div>
+      </div>
+
+      <div class="nav-group" data-nav-family="intelligence">
+        <button class="nav-tab nav-menu-trigger" type="button" aria-haspopup="true" aria-expanded="false">Intelligence <span aria-hidden="true">▾</span></button>
+        <div class="nav-menu" role="menu">
+          <button class="nav-menu-item" data-view="coach" role="menuitem">AI Coach / Sentinel</button>
+          <button class="nav-menu-item" data-view="reports" role="menuitem">Reports</button>
+        </div>
+      </div>
+
+      <div class="nav-group" data-nav-family="data">
+        <button class="nav-tab nav-menu-trigger" type="button" aria-haspopup="true" aria-expanded="false">Data <span aria-hidden="true">▾</span></button>
+        <div class="nav-menu" role="menu">
+          <button class="nav-menu-item" data-view="data" role="menuitem">Data Workspace</button>
+          <button class="nav-menu-item" data-view="transactions" role="menuitem">Transaction Center</button>
+          <button class="nav-menu-item" data-view="topology" role="menuitem">Money Map</button>
+        </div>
+      </div>
+
+      <button class="nav-tab" data-view="settings">Settings</button>
+    </nav>
+
+    <main>
+      <section id="dashboard" class="view active-view" aria-labelledby="dashboardTitle"></section>
+      <section id="topology" class="view" aria-labelledby="topologyTitle"></section>
+      <section id="cashflow" class="view" aria-labelledby="cashflowTitle"></section>
+      <section id="budget" class="view" aria-labelledby="budgetTitle"></section>
+      <section id="debt" class="view" aria-labelledby="debtTitle"></section>
+      <section id="goals" class="view" aria-labelledby="goalsTitle"></section>
+      <section id="retirement" class="view" aria-labelledby="retirementTitle"></section>
+      <section id="forecast" class="view" aria-labelledby="forecastTitle"></section>
+      <section id="transactions" class="view" aria-labelledby="transactionsTitle"></section>
+      <section id="planning" class="view" aria-labelledby="planningTitle"></section>
+      <section id="coach" class="view" aria-labelledby="coachTitle"></section>
+      <section id="reports" class="view" aria-labelledby="reportsTitle"></section>
+      <section id="data" class="view" aria-labelledby="dataTitle"></section>
+      <section id="settings" class="view" aria-labelledby="settingsTitle"></section>
+    </main>
+
+    <footer class="footer-note">
+      Aureon is a local-first planning prototype branched from WealthPath. All sample values should be replaced with actual household data before decisions. This tool provides educational planning support, not financial, tax, or legal advice.
+    </footer>
+  </div>
+
+  <script src="data/seed.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

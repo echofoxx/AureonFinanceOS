@@ -1,0 +1,29 @@
+services:
+  aureon:
+    build: .
+    container_name: aureon-finance-os
+    ports:
+      - "8097:80"
+    depends_on:
+      - aureon-api
+    restart: unless-stopped
+
+  aureon-api:
+    build: ./backend
+    container_name: aureon-finance-os-api
+    volumes:
+      - aureon-db:/data
+    environment:
+      # Set real values in a .env file next to this compose file (copy
+      # .env.example). AUREON_SECRET_KEY signs session cookies AND derives
+      # the key that encrypts the AI provider API key at rest -- if it changes,
+      # existing sessions and the stored AI key become unreadable (log in again
+      # and re-enter the AI key to recover; financial data is unaffected).
+      # The app shows a persistent warning banner while placeholders are in use.
+      - AUREON_SECRET_KEY=${AUREON_SECRET_KEY:-change-this-to-a-long-random-string}
+      - AUREON_DEFAULT_PASSPHRASE=${AUREON_DEFAULT_PASSPHRASE:-change-this-before-first-login}
+      - AUREON_COOKIE_SECURE=${AUREON_COOKIE_SECURE:-false}
+    restart: unless-stopped
+
+volumes:
+  aureon-db:
